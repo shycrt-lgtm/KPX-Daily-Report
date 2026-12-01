@@ -153,12 +153,19 @@
    "total": 110.02,
    "first_seen": "2026-11-04",
    "history": []
+  },
+  "202611": {
+   "land": 134.17,
+   "jeju": 133.02,
+   "total": 134.16,
+   "first_seen": "2026-12-01",
+   "history": []
   }
  },
  "status": {
-  "at": "2026-11-30 12:33 KST",
+  "at": "2026-12-01 14:36 KST",
   "ok": true,
-  "note": "22개월 읽음"
+  "note": "23개월 읽음"
  },
  "source": "https://new.kpx.or.kr/smpMonthly.es?mid=a10406030000",
  "meta": {
@@ -169,5 +176,5 @@
   "first_seen": "자동 수집으로 해당 월 값을 처음 확인한 날짜(KST). null = 수집 시작(2026-10-17) 전에 이미 게시됨",
   "history": "게시 후 값이 바뀐 경우 이전 값과 변경 확인일"
  },
- "latest_month": "202610"
+ "latest_month": "202611"
 }
