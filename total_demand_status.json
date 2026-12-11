@@ -1,11 +1,9 @@
 {
  "snapshot": {
   "ok": true,
-  "note": "20261211 08시대 기록 (기준 0850, PPA 277.555, BTM 83.8025)",
-  "log": [
-   "getSumperfuel5m 통신 실패 ReadTimeout"
-  ],
-  "at": "2026-12-11 08:57 KST"
+  "note": "20261211 23시대 기록 (기준 2340, PPA 0.0, BTM 0.0)",
+  "log": [],
+  "at": "2026-12-11 23:47 KST"
  },
  "market": {
   "ok": true,
