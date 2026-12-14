@@ -10,10 +10,9 @@
   "note": "1일 갱신",
   "log": [
    "getPwrAmountByGen 통신 실패 ConnectionError",
-   "getPwrAmountByGen 통신 실패 SSLError",
    "getPwrAmountByGen 통신 실패 ConnectionError",
-   "getPwrAmountByGen 통신 실패 ReadTimeout"
+   "getPwrAmountByGen 통신 실패 ConnectionError"
   ],
-  "at": "2026-12-14 14:31 KST"
+  "at": "2026-12-14 19:03 KST"
  }
 }
