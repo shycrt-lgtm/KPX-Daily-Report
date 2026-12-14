@@ -8,7 +8,12 @@
  "market": {
   "ok": true,
   "note": "1일 갱신",
-  "log": [],
-  "at": "2026-12-14 08:28 KST"
+  "log": [
+   "getPwrAmountByGen 통신 실패 ConnectionError",
+   "getPwrAmountByGen 통신 실패 SSLError",
+   "getPwrAmountByGen 통신 실패 ConnectionError",
+   "getPwrAmountByGen 통신 실패 ReadTimeout"
+  ],
+  "at": "2026-12-14 14:31 KST"
  }
 }
