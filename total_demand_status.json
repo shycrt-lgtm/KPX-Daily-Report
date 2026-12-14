@@ -1,9 +1,12 @@
 {
  "snapshot": {
   "ok": true,
-  "note": "20261214 13시대 기록 (기준 1310, PPA 2693.87, BTM 903.615)",
-  "log": [],
-  "at": "2026-12-14 13:20 KST"
+  "note": "20261214 17시대 기록 (기준 1720, PPA 49.1925, BTM 27.1632)",
+  "log": [
+   "getSumperfuel5m 통신 실패 ConnectionError",
+   "getSumperfuel5m 통신 실패 ConnectionError"
+  ],
+  "at": "2026-12-15 07:15 KST"
  },
  "market": {
   "ok": true,
