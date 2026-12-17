@@ -1,13 +1,9 @@
 {
  "snapshot": {
-  "ok": false,
-  "note": "현재값 미수신",
-  "log": [
-   "getSumperfuel5m 통신 실패 SSLError",
-   "getSumperfuel5m 통신 실패 ConnectionError",
-   "getSumperfuel5m 통신 실패 ReadTimeout"
-  ],
-  "at": "2026-12-17 23:11 KST"
+  "ok": true,
+  "note": "20261218 04시대 기록 (기준 0435, PPA 0.0, BTM 0.0)",
+  "log": [],
+  "at": "2026-12-18 04:39 KST"
  },
  "market": {
   "ok": true,
