@@ -1,9 +1,13 @@
 {
  "snapshot": {
-  "ok": true,
-  "note": "20261219 02시대 기록 (기준 0230, PPA 0.0, BTM 0.0)",
-  "log": [],
-  "at": "2026-12-19 02:37 KST"
+  "ok": false,
+  "note": "현재값 미수신",
+  "log": [
+   "getSumperfuel5m 통신 실패 ConnectionError",
+   "getSumperfuel5m 통신 실패 ConnectionError",
+   "getSumperfuel5m 통신 실패 ConnectionError"
+  ],
+  "at": "2026-12-19 06:50 KST"
  },
  "market": {
   "ok": true,
