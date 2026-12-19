@@ -163,9 +163,9 @@
   }
  },
  "status": {
-  "at": "2026-12-19 10:26 KST",
-  "ok": true,
-  "note": "23개월 읽음"
+  "at": "2026-12-20 04:03 KST",
+  "ok": false,
+  "note": "표 형식 인식 실패"
  },
  "source": "https://new.kpx.or.kr/smpMonthly.es?mid=a10406030000",
  "meta": {
