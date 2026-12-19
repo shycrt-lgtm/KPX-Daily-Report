@@ -3,11 +3,11 @@
   "ok": false,
   "note": "현재값 미수신",
   "log": [
-   "getSumperfuel5m 통신 실패 ConnectionError",
-   "getSumperfuel5m 통신 실패 ConnectionError",
-   "getSumperfuel5m 통신 실패 ConnectionError"
+   "getSumperfuel5m 통신 실패 ConnectTimeout",
+   "getSumperfuel5m 통신 실패 ConnectTimeout",
+   "getSumperfuel5m 통신 실패 ConnectTimeout"
   ],
-  "at": "2026-12-19 06:50 KST"
+  "at": "2026-12-19 10:13 KST"
  },
  "market": {
   "ok": true,
