@@ -1,13 +1,12 @@
 {
  "snapshot": {
-  "ok": false,
-  "note": "현재값 미수신",
+  "ok": true,
+  "note": "20261220 09시대 기록 (기준 0935, PPA 2122.18, BTM 723.727)",
   "log": [
-   "getSumperfuel5m 통신 실패 ConnectTimeout",
-   "getSumperfuel5m 통신 실패 ConnectTimeout",
-   "getSumperfuel5m 통신 실패 ConnectTimeout"
+   "getSumperfuel5m 통신 실패 ConnectionError",
+   "getSumperfuel5m 통신 실패 ConnectionError"
   ],
-  "at": "2026-12-20 07:03 KST"
+  "at": "2026-12-20 09:41 KST"
  },
  "market": {
   "ok": true,
