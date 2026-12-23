@@ -10,13 +10,13 @@
   "at": "2026-12-23 11:10 KST"
  },
  "market": {
-  "ok": false,
-  "note": "자료 미수신 — 기존 값 유지",
+  "ok": true,
+  "note": "1일 갱신",
   "log": [
-   "getPwrAmountByGen 통신 실패 ConnectTimeout",
-   "getPwrAmountByGen 통신 실패 ConnectTimeout",
-   "getPwrAmountByGen 통신 실패 ConnectTimeout"
+   "getPwrAmountByGen 통신 실패 ConnectionError",
+   "getPwrAmountByGen 통신 실패 ConnectionError",
+   "getPwrAmountByGen 통신 실패 ConnectionError"
   ],
-  "at": "2026-12-23 05:47 KST"
+  "at": "2026-12-23 11:38 KST"
  }
 }
