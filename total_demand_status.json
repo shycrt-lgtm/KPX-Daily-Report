@@ -1,12 +1,13 @@
 {
  "snapshot": {
-  "ok": true,
-  "note": "20261225 07시대 기록 (기준 0735, PPA 50.714, BTM 30.8576)",
+  "ok": false,
+  "note": "현재값 미수신",
   "log": [
-   "getSumperfuel5m 통신 실패 ConnectionError",
-   "getSumperfuel5m 통신 실패 ConnectionError"
+   "getSumperfuel5m 통신 실패 ConnectTimeout",
+   "getSumperfuel5m 통신 실패 ConnectTimeout",
+   "getSumperfuel5m 통신 실패 ConnectTimeout"
   ],
-  "at": "2026-12-25 07:43 KST"
+  "at": "2026-12-25 12:03 KST"
  },
  "market": {
   "ok": true,
