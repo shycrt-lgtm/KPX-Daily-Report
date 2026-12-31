@@ -10,12 +10,11 @@
  },
  "market": {
   "ok": true,
-  "note": "2일 갱신",
+  "note": "0일 갱신",
   "log": [
-   "getPwrAmountByGen 통신 실패 ConnectionError",
    "getPwrAmountByGen 통신 실패 ConnectionError",
    "getPwrAmountByGen 통신 실패 ConnectionError"
   ],
-  "at": "2026-12-31 06:08 KST"
+  "at": "2026-12-31 11:52 KST"
  }
 }
